@@ -1,6 +1,6 @@
-GRAMMAR := 'module' IDENTIFIER 'where' IMPORT* DECL*
+MODULE := { IMPORT } { DECL } [ EXPR1 ]
 
-IMPORT := 'import' URL [ 'as' IDENTIFIER ] ';'
+IMPORT := 'import' ( URL | IDENTIFIER ) [ 'as' IDENTIFIER ] ';'
 
 DECL := IDENTIFIER+ '=' EXPR1 ';'
 
