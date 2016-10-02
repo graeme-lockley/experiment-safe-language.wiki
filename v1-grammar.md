@@ -1,6 +1,6 @@
 MODULE := { IMPORT } { DECL } [ EXPR1 ]
 
-IMPORT := 'import' URL 'as' IDENTIFIER ';'
+IMPORT := 'import' CONSTANT_URL 'as' IDENTIFIER ';'
 
 DECL := IDENTIFIER+ '=' EXPR1 ';'
 
