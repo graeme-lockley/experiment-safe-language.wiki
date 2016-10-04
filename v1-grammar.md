@@ -22,7 +22,7 @@ EXPR7 := EXPR8 { ( '+' | '-') EXPR8 }
 
 EXPR8 := EXPR9 { ( '*' | '/' ) EXPR9 }
 
-EXPR9 := EXPR10 | ( '!' | '+' | '-' ) EXPR10
+EXPR9 := EXPR10 | ( '!' | '+' | '-' ) EXPR9
 
 EXPR10 := EXPR11 { 'o' EXPR11 }
 
