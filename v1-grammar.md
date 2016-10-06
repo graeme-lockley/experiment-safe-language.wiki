@@ -30,7 +30,7 @@ EXPR11 := '(' EXPR1 ')'
        | '(' ( '||' | '&&' | '==' | '!=' | '<' | '<=' | '>' | '>=' | '++' | '+' | '-' | '*' | '/' ) ')'
        | '(' ')'
        | IDENTIFIER [ '.' IDENTIFIER ]
-       | '\' ( IDENTIFIER | '(' ')' ) { ( IDENTIFIER | '(' ')' )  } '->' EXPR1
+       | '\' IDENTIFIER { IDENTIFIER } '->' EXPR1
        | CONSTANT_CHAR
        | CONSTANT_INTEGER
        | 'true'
