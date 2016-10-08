@@ -4,8 +4,7 @@ IMPORT := 'import' CONSTANT_URL 'as' IDENTIFIER ';'
 
 DECL := IDENTIFIER+ '=' EXPR1 ';'
 
-EXPR1 := EXPR2 { EXPR2 }
-       | 'if' EXPR1 'then' EXPR1 'else' EXPR1
+EXPR1 := 'if' EXPR1 'then' EXPR1 'else' EXPR1
        | '{' EXPR1 { ';' EXPR1 } '}'
 
 EXPR2 := EXPR3 { '||' EXPR3 }
@@ -26,7 +25,9 @@ EXPR9 := EXPR10 | ( '!' | '+' | '-' ) EXPR9
 
 EXPR10 := EXPR11 { 'o' EXPR11 }
 
-EXPR11 := '(' EXPR1 ')'
+EXPR11 := EXPR12 { EXPR12 }
+
+EXPR12 := '(' EXPR1 ')'
        | '(' ( '||' | '&&' | '==' | '!=' | '<' | '<=' | '>' | '>=' | '++' | '+' | '-' | '*' | '/' ) ')'
        | '(' ')'
        | IDENTIFIER [ '.' IDENTIFIER ]
