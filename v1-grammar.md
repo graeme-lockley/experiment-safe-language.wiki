@@ -2,7 +2,7 @@ MODULE := { IMPORT } { DECL } [ EXPR1 ]
 
 IMPORT := 'import' CONSTANT_URL 'as' IDENTIFIER ';'
 
-DECL := IDENTIFIER+ '=' EXPR1 ';'
+DECL := IDENTIFIER+ '=' EXPR1 [ 'assumptions' '{' EXPR1 { ';' EXPR1 } ] ';'
 
 EXPR1 := 'if' EXPR1 'then' EXPR1 'else' EXPR1
        | '{' EXPR1 { ';' EXPR1 } '}'
