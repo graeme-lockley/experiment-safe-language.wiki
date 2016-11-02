@@ -6,6 +6,7 @@ This wiki captures the thinking and rationale as well as technical detail that i
 ## Grammar
 
 *  [V1 Grammar](v1 grammar)
+*  [V3 Grammar](v3 grammar)
 
 ## Library Principles
 
