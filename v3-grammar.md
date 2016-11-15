@@ -7,8 +7,9 @@ DECL := IDENTIFIER+ '=' EXPR1 [ 'assumptions' '{' EXPR1 { ';' EXPR1 } ]
 EXPR1 := 'let' '{' DECL { ';' DECL } '}' 'in' EXPR2
        | EXPR2 [ 'where' '{' DECL { ';' DECL } '}' ]
  
-EXPR2 := 'if' EXPR2 'then' EXPR2 'else' EXPR2
-       | '{' EXPR2 { ';' EXPR2 } '}'
+EXPR2 := 'if' EXPR1 'then' EXPR1 'else' EXPR1
+       | '{' EXPR1 { ';' EXPR1 } '}'
+       | EXPR3
 
 EXPR3 := EXPR4 { '||' EXPR4 }
 
